@@ -12,3 +12,7 @@ https://github.com/josephmisiti/awesome-machine-learning
 ### AI training profiler
 
 https://github.com/graphsignal/graphsignal
+
+### Debugging Neural Networks
+
+https://wandb.ai/ayush-thakur/debug-neural-nets/reports/Visualizing-and-Debugging-Neural-Networks-with-PyTorch-and-W-B--Vmlldzo2OTUzNA

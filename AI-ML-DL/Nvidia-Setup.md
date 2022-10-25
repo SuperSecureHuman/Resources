@@ -67,7 +67,7 @@ tar -xvf cudnn.tar.xz
  # Assuming current working directory is cudnn root folder
  cd lib
  
- czvf lib.tgz *
+ tar -czvf lib.tgz *
  
  # This will create a single archive will all the files that we need
  

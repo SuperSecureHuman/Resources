@@ -1,0 +1,54 @@
+# Gcc version changing
+
+In case you use some premade script to compile something and dont find a easy way to change your GCC version, (or any package version) do the following.
+
+
+## Check ur current path order.
+
+```bash
+echo $PATH | tr ':' '\n'
+
+/home/venom/miniconda3/bin
+/home/venom/miniconda3/condabin
+/usr/local/cuda/bin
+/usr/local/bin
+/usr/bin
+/bin
+/usr/local/sbin
+/home/venom/bin
+/usr/lib/jvm/default/bin
+/usr/bin/site_perl
+/usr/bin/vendor_perl
+/usr/bin/core_perl
+```
+
+Here note down the top most folder that you have access too
+
+## Create symlink of the file u want in the top most folder
+
+Now, in the top most folder, create the symlink of the package you need. In my case, I want to use gcc-11 instead of already available gcc (which is version 12)
+
+```bash
+sudo ln -s $(which gcc-11) /home/venom/miniconda3/bin/gcc
+sudo ln -s $(which g++-11) /home/venom/miniconda3/bin/g++
+```
+
+Now  rehash gcc to remove the old, remembered gcc location
+
+```bash
+hash -r
+```
+Then reopen the terminal. You will find the gcc version is different now. You can confirm with `which` command
+
+## Reverting back
+
+```bash
+sudo rm /home/venom/miniconda3/bin/gcc /home/venom/miniconda3/bin/g++
+hash -r
+```
+
+
+## Note
+
+You can even create a folder exclusive to these stuff, and always have it in the top.
+

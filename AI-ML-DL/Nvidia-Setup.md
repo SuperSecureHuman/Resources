@@ -67,7 +67,7 @@ tar -xvf cudnn.tar.xz
  # Assuming current working directory is cudnn root folder
  cd lib
  
- czvf lib.tgz *
+ tar -czvf lib.tgz *
  
  # This will create a single archive will all the files that we need
  
@@ -75,7 +75,7 @@ tar -xvf cudnn.tar.xz
  
  cd /usr/local/cuda/lib64
  
- tar -xvf lib.tgz
+ sudo tar -xvf lib.tgz
  ```
  Run `sudo ldconfig` to see if there are any library errors
  

@@ -75,7 +75,7 @@ tar -xvf cudnn.tar.xz
  
  cd /usr/local/cuda/lib64
  
- tar -xvf lib.tgz
+ sudo tar -xvf lib.tgz
  ```
  Run `sudo ldconfig` to see if there are any library errors
  

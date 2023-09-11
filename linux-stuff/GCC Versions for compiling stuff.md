@@ -8,8 +8,9 @@ In case you use some premade script to compile something and dont find a easy wa
 ```bash
 echo $PATH | tr ':' '\n'
 
-/home/venom/miniconda3/bin
-/home/venom/miniconda3/condabin
+/home/venom/mambaforge/bin
+/home/venom/mambaforge/condabin
+/home/venom/.nvm/versions/node/v18.17.1/bin
 /usr/local/cuda/bin
 /usr/local/bin
 /usr/bin
@@ -20,6 +21,8 @@ echo $PATH | tr ':' '\n'
 /usr/bin/site_perl
 /usr/bin/vendor_perl
 /usr/bin/core_perl
+/home/venom/.local/share/JetBrains/Toolbox/scripts
+/home/venom/.npm-packages/bin
 ```
 
 Here note down the top most folder that you have access too
@@ -29,8 +32,8 @@ Here note down the top most folder that you have access too
 Now, in the top most folder, create the symlink of the package you need. In my case, I want to use gcc-11 instead of already available gcc (which is version 12)
 
 ```bash
-sudo ln -s $(which gcc-11) /home/venom/miniconda3/bin/gcc
-sudo ln -s $(which g++-11) /home/venom/miniconda3/bin/g++
+sudo ln -s $(which gcc-11) /home/venom/mambaforge/bin/gcc
+sudo ln -s $(which g++-11) /home/venom/mambaforge/bin/g++
 ```
 
 Now  rehash gcc to remove the old, remembered gcc location
@@ -43,7 +46,7 @@ Then reopen the terminal. You will find the gcc version is different now. You ca
 ## Reverting back
 
 ```bash
-sudo rm /home/venom/miniconda3/bin/gcc /home/venom/miniconda3/bin/g++
+sudo rm /home/venom/mambaforge/bin/gcc /home/venom/mambaforge/bin/g++
 hash -r
 ```
 

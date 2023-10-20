@@ -35,6 +35,7 @@ Now, in the top most folder, create the symlink of the package you need. In my c
 sudo ln -s $(which gcc-11) /home/venom/mambaforge/bin/gcc
 sudo ln -s $(which g++-11) /home/venom/mambaforge/bin/g++
 sudo ln -s $(which c++-11) /home/venom/mambaforge/bin/c++
+sudo ln -s $(which cc-11) /home/venom/mambaforge/bin/cc
 ```
 
 Now  rehash gcc to remove the old, remembered gcc location
@@ -47,7 +48,7 @@ Then reopen the terminal. You will find the gcc version is different now. You ca
 ## Reverting back
 
 ```bash
-sudo rm /home/venom/mambaforge/bin/gcc /home/venom/mambaforge/bin/g++ /home/venom/mambaforge/bin/c++
+sudo rm /home/venom/mambaforge/bin/gcc /home/venom/mambaforge/bin/g++ /home/venom/mambaforge/bin/c++ /home/venom/mambaforge/bin/cc
 hash -r
 ```
 
